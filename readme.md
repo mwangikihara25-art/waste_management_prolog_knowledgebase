@@ -1,3 +1,11 @@
+#   KNOWLEDGE REPRESENTATION AND REASONING GROUP ASSIGNMENT 1
+## Group Members
+1. Alex Kihara Mwangi - C026-01-0894/2025
+2. Mercy Bii - C026-01-0914/2025
+3. Meshack Setek - C026-01-0
+4. Eleanor Wangeci - C026-01-0944/2025
+5. Lucy Njeri - C026-01-
+
 # NYERI COUNTY WASTE MANAGEMENT
 ## Knowledge Representation And Reasoning Assignment.
 
@@ -14,3 +22,23 @@ In our group we identified the following problems:
  It uses Predicate Logic and Prolog to represent facts, relationships and rules related to waste management.
 
  ## 2. Project Objectives
+Identify facts related to poor waste management.
+Represent the facts using predicate logic.
+Develop a Prolog knowledge base.
+Use logical rules to deduce new information.
+Test the knowledge base using Prolog queries
+
+## 3. Technologies Used
+SWI prolog
+Visual Studio code
+
+## 4. How to run it
+- Open SWI prolog console
+- Load the Knowledge base using Consult
+- Run queries
+
+## 5. Expected Outcome
+The knowledge base should answer questions about residents, waste disposal, pollution, waste collection and recycling using logical facts and rules.
+
+## 6. Conclusion
+This project demonstrates how Predicate Logic and Prolog can be applied to represent knowledge and reason about a real-life environmental problem in Nyeri County.
