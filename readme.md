@@ -2,9 +2,9 @@
 ## Group Members
 1. Alex Kihara Mwangi - C026-01-0894/2025
 2. Mercy Bii - C026-01-0914/2025
-3. Meshack Setek - C026-01-0
+3. Meshack Setek - C026-01-0974/2025
 4. Eleanor Wangeci - C026-01-0944/2025
-5. Lucy Njeri - C026-01-
+5. Lucy Njeri - C026-01-0934/2025
 
 # NYERI COUNTY WASTE MANAGEMENT
 ## Knowledge Representation And Reasoning Assignment.
@@ -12,8 +12,8 @@
 ## 1. Description
 In our group we identified the following problems:
  i) Nyeri County Waste Management
- ii)
- iii)
+ ii)Limited Digital litracy and Internet Access
+ iii) Nandi dairy cooperative
  iv)
  v)
  After discussing all the problems we agreed to use the problem on waste management as our project for this assignment.
@@ -42,3 +42,7 @@ The knowledge base should answer questions about residents, waste disposal, poll
 
 ## 6. Conclusion
 This project demonstrates how Predicate Logic and Prolog can be applied to represent knowledge and reason about a real-life environmental problem in Nyeri County.
+
+## Use of AI
+
+In our project we used AI to help us in converting the facts and rules into prolog statements and how to run the queries.
